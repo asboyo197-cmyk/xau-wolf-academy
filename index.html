@@ -1,58 +1,194 @@
 <!doctype html>
-<html lang="am"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#081321"><meta name="description" content="XAU WOLF Trading Academy">
-<link rel="manifest" href="manifest.webmanifest"><title>XAU WOLF Trading Academy</title>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081321">
+<meta name="description" content="XAU WOLF Trading Academy - XAUUSD Trading Education and Practice">
+<link rel="manifest" href="manifest.webmanifest">
+<title>XAU WOLF Trading Academy</title>
 <style>
-:root{--bg:#07111f;--panel:#101e30;--gold:#e6b84b;--muted:#aab6c5;--white:#f5f7fa}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:16px system-ui,Arial,sans-serif}
-header{padding:24px 18px;background:linear-gradient(135deg,#101e30,#07111f);border-bottom:1px solid #25364b}
-.brand{color:var(--gold);font-weight:900;letter-spacing:2px;font-size:26px}header p{color:var(--muted);margin:5px 0 0}
-main{padding:16px;max-width:850px;margin:auto}.hero{padding:20px;border:1px solid #35445a;border-radius:18px;background:linear-gradient(145deg,#15263b,#0b1727)}
-h1{font-size:24px;margin:0 0 8px}.gold{color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
-.card{background:var(--panel);border:1px solid #25364b;border-radius:14px;padding:15px;margin:14px 0}.card h3{margin:0 0 7px;color:var(--gold);font-size:16px}.card p{color:var(--muted);font-size:14px;margin:6px 0}
-button{border:0;border-radius:10px;background:var(--gold);color:#101827;font-weight:800;padding:12px 15px;margin:5px 5px 5px 0}button.alt{background:#26384e;color:white}
-.scenario{display:none}.scenario.active{display:block}.result{padding:12px;border-radius:10px;background:#0a1524;color:var(--muted);margin-top:10px;min-height:44px}
-label{display:block;margin:8px 0;color:var(--muted)}input{width:100%;padding:11px;border-radius:9px;border:1px solid #40536a;background:#07111f;color:white}
-.step{border-left:3px solid var(--gold);padding:8px 12px;margin:12px 0;background:#0b192a;border-radius:0 9px 9px 0}.check{display:flex;gap:9px;align-items:flex-start;margin:10px 0;color:var(--muted)}.check input{width:auto;margin-top:4px}
-footer{text-align:center;color:#8291a4;padding:25px;font-size:12px}@media(max-width:520px){.grid{grid-template-columns:1fr}h1{font-size:21px}}
-</style></head><body>
-<header><div class="brand">XAU WOLF</div><p>TRADING ACADEMY • LEARN. PRACTICE. IMPROVE.</p></header><main>
-<div class="hero"><h1>ወደ <span class="gold">XAU WOLF</span> Trading Academy እንኳን በደህና መጡ</h1><p>የXAUUSD ግብይትን በደረጃ በደረጃ ይማሩ፤ ይለማመዱ፤ የሪስክ አስተዳደርን ይጠናክሩ።</p></div>
-<div class="grid">
-<div class="card"><h3>01 • Candlesticks</h3><p>Open, High, Low, Close፣ bullish/bearish candles እና rejection.</p></div>
-<div class="card"><h3>02 • Market Structure</h3><p>Higher High, Higher Low, Lower High, Lower Low እና trend.</p></div>
-<div class="card"><h3>03 • Support & Resistance</h3><p>ዋና የዋጋ ዞኖችን መለየት እና retest መጠበቅ።</p></div>
-<div class="card"><h3>04 • Risk Management</h3><p>Lot size፣ Stop Loss፣ Take Profit እና Risk/Reward.</p></div>
-<div class="card"><h3>05 • Wyckoff</h3><p>Accumulation, Distribution, Spring እና Upthrust.</p></div>
-<div class="card"><h3>06 • Trading Psychology</h3><p>ትዕግስት፣ ዲሲፕሊን እና የኪሳራ ቁጥጥር።</p></div></div>
-<section class="card"><h3>07 • XAUUSD M5 Scalping Strategy</h3>
-<p>ይህ የትምህርት ስርዓት ነው፤ የቀጥታ የገበያ ምልክት አይደለም። በመጀመሪያ Demo ላይ ይለማመዱ።</p>
-<div class="step"><b>1 — H1/M15 አቅጣጫ</b><p>Higher High + Higher Low ካሉ የBUY እድልን ይመልከቱ። Lower High + Lower Low ካሉ የSELL እድልን ይመልከቱ። አቅጣጫው ግልጽ ካልሆነ WAIT።</p></div>
-<div class="step"><b>2 — Support / Resistance</b><p>በM15 ላይ ዋጋው ቀድሞ የተመለሰባቸውን የዋጋ ክልሎች ይምረጡ። አንድ ትክክለኛ ዋጋ ሳይሆን Zone እንደሆነ ያስቡ።</p></div>
-<div class="step"><b>3 — Breakout & Retest</b><p>BUY ለመፈለግ Resistance በላይ M5 candle እንዲዘጋ እና ወደ ዞኑ retest እንዲያደርግ ይጠብቁ። SELL ለመፈለግ Support በታች መዝጋትና retest ይጠብቁ። Fake breakout ሊኖር ይችላል።</p></div>
-<div class="step"><b>4 — M5 Confirmation</b><p>BUY ለመግባት bullish rejection/engulfing፤ SELL ለመግባት bearish rejection/engulfing ይፈልጉ። Candle ሳይዘጋ አትቸኩሉ።</p></div>
-<div class="step"><b>5 — Stop Loss / Take Profit</b><p>SL ከsetup የሚሰርዝበት የSwing Low/High በስተጀርባ ያስቀምጡ። TP በሚቀጥለው Support/Resistance ወይም ቢያንስ 1:2 Risk/Reward እንዲሆን ያቅዱ።</p></div>
-<div class="step"><b>6 — Risk & News</b><p>የኪሳራ መጠንን ከመግባት በፊት ይወስኑ። ከፍተኛ ተፅዕኖ ያለው ዜና ጊዜ spread እና volatility ሊጨምሩ ይችላሉ፤ ካልተረጋጋ WAIT ይበሉ።</p></div>
-<h3>የM5 መግቢያ Checklist</h3>
-<label class="check"><input type="checkbox" class="gate"> H1/M15 አቅጣጫ ግልጽ ነው።</label>
-<label class="check"><input type="checkbox" class="gate"> Support/Resistance zone ተለይቷል።</label>
-<label class="check"><input type="checkbox" class="gate"> Breakout እና retest ተረጋግጠዋል።</label>
-<label class="check"><input type="checkbox" class="gate"> M5 candle ተዘግቷል እና confirmation አለ።</label>
-<label class="check"><input type="checkbox" class="gate"> SL፣ TP እና risk ተወስነዋል።</label>
-<button onclick="checkGates()">Checklist አረጋግጥ</button><div class="result" id="gateout">ነጥቦቹን ከመረመሩ በኋላ ያረጋግጡ።</div></section>
-<section class="card"><h3>የM5 ልምምድ</h3><p>ለእያንዳንዱ ሁኔታ BUY፣ SELL ወይም WAIT ይምረጡ።</p>
-<div class="scenario active" id="s1"><b>ሁኔታ 1:</b> ዋጋ ከResistance በላይ ተዘግቶ ወደ ዞኑ retest አድርጎ bullish rejection አሳየ።<p><button onclick="answer(1,'BUY')">BUY</button><button class="alt" onclick="answer(1,'SELL')">SELL</button><button class="alt" onclick="answer(1,'WAIT')">WAIT</button></p></div>
-<div class="scenario" id="s2"><b>ሁኔታ 2:</b> በResistance ላይ bearish rejection ታይቶ M5 candle ከዞኑ በታች ተዘጋ።<p><button class="alt" onclick="answer(2,'BUY')">BUY</button><button onclick="answer(2,'SELL')">SELL</button><button class="alt" onclick="answer(2,'WAIT')">WAIT</button></p></div>
-<div class="scenario" id="s3"><b>ሁኔታ 3:</b> ከፍተኛ ተፅዕኖ ያለው ዜና ሊወጣ ነው፤ ገበያው በፍጥነት ይንቀሳቀሳል።<p><button class="alt" onclick="answer(3,'BUY')">BUY</button><button class="alt" onclick="answer(3,'SELL')">SELL</button><button onclick="answer(3,'WAIT')">WAIT</button></p></div>
-<div class="result" id="feedback">መልስዎን ይምረጡ።</div><button class="alt" onclick="next()">ቀጣይ ልምምድ →</button></section>
-<section class="card"><h3>Risk Calculator (ምሳሌ)</h3><label>Account balance ($)<input id="bal" type="number" value="10" min="0"></label><label>Risk (%)<input id="risk" type="number" value="1" min="0" max="100" step=".1"></label><button onclick="calc()">Calculate Risk</button><div class="result" id="riskout">የሚፈቀደውን የኪሳራ መጠን ያሳያል።</div></section>
-<section class="card"><h3>የግብይት ደህንነት</h3><p>ይህ የትምህርት አፕ ነው። የቀጥታ ገበያ ዳታ ወይም BUY/SELL ምልክት አያቀርብም። በDemo ይለማመዱ፤ ያለ Stop Loss አይግቡ።</p></section>
-</main><footer>© XAU WOLF Trading Academy • Educational use only</footer>
+:root{--bg:#07111f;--panel:#101e30;--panel2:#14263b;--gold:#e8bd55;--blue:#54a9ff;--text:#eef4fb;--muted:#9aabc0;--green:#39c98a;--red:#ff6b75}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.6}
+header{padding:22px 18px;background:linear-gradient(135deg,#101f33,#07111f);border-bottom:1px solid #24364b}
+.brand{color:var(--gold);font-weight:900;letter-spacing:2px;font-size:20px}
+.hero{margin-top:12px}.hero h1{font-size:25px;margin:4px 0}.hero p{color:var(--muted);margin:0}
+main{padding:16px;max-width:850px;margin:auto}
+h2{font-size:20px;margin:26px 0 12px;color:var(--gold)}
+h3{font-size:16px;margin:0 0 8px;color:var(--gold)}
+.card{background:var(--panel);border:1px solid #263b53;border-radius:14px;padding:15px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}
+.tag{display:inline-block;background:#1c3550;color:#9dccff;border-radius:20px;padding:3px 9px;font-size:12px}
+p,li{color:#d5dfeb}.muted{color:var(--muted)}.gold{color:var(--gold)}.blue{color:var(--blue)}
+button,input,select{font:inherit}button{border:0;border-radius:10px;padding:10px 14px;background:var(--gold);color:#17202b;font-weight:800;cursor:pointer;margin:4px 3px 4px 0}
+button.secondary{background:#263b53;color:var(--text)}button.buy{background:#1e9e70;color:white}button.sell{background:#c74b59;color:white}
+input,select{width:100%;padding:11px;border-radius:9px;border:1px solid #3a506a;background:#091625;color:white;margin:5px 0 12px}
+label{display:block;color:var(--muted);font-size:13px}
+.step{border-left:3px solid var(--gold);padding:7px 12px;margin:9px 0;background:#0b1929;border-radius:0 8px 8px 0}
+.checkrow{display:flex;gap:9px;align-items:flex-start;margin:10px 0;color:#dce6f1}
+.checkrow input{width:auto;margin-top:6px;accent-color:var(--gold)}
+.result{padding:12px;border-radius:10px;background:#0a1929;margin-top:10px}
+.scenario{display:none}.scenario.active{display:block}
+footer{text-align:center;color:#8291a4;padding:24px 12px;font-size:12px}
+hr{border:0;border-top:1px solid #293c52;margin:18px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">XAU WOLF</div>
+  <div class="hero">
+    <span class="tag">TRADING ACADEMY • PRO</span>
+    <h1>የXAUUSD ትሬዲንግ ትምህርት</h1>
+    <p>ተማር • ተለማመድ • አደጋህን ተቆጣጠር</p>
+  </div>
+</header>
+<main>
+  <section>
+    <h2>01 • የCandlestick መሠረቶች</h2>
+    <div class="grid">
+      <div class="card"><h3> Bullish Candle</h3><p>የግዢ ግፊት ጠንካራ መሆኑን ያመለክታል። ብቻውን BUY ምልክት አይደለም።</p></div>
+      <div class="card"><h3>Bearish Candle</h3><p>የሽያጭ ግፊት መኖሩን ያሳያል። ከMarket Structure ጋር አረጋግጥ።</p></div>
+      <div class="card"><h3>Pin Bar</h3><p>ረጅም wick የዋጋ መከልከልን ሊያመለክት ይችላል።</p></div>
+      <div class="card"><h3>Engulfing</h3><p>አዲሱ candle የቀድሞውን body ሲሸፍን የግፊት ለውጥ ሊያመለክት ይችላል።</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>02 • Market Structure</h2>
+    <div class="card">
+      <p><b class="gold">Uptrend:</b> Higher High (HH) + Higher Low (HL).</p>
+      <p><b class="gold">Downtrend:</b> Lower High (LH) + Lower Low (LL).</p>
+      <p><b class="gold">Range:</b> ዋጋው በSupport እና Resistance መካከል ሲንቀሳቀስ።</p>
+      <p class="muted">H1 እና M15 አቅጣጫን ለመለየት፤ M5 ደግሞ የመግቢያ ማረጋገጫ ለማግኘት ተጠቀም።</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>03 • Support & Resistance</h2>
+    <div class="card">
+      <p><b class="gold">Support:</b> ገዢዎች ሊገቡበት የሚችል የዋጋ ክልል።</p>
+      <p><b class="gold">Resistance:</b> ሻጮች ሊገቡበት የሚችል የዋጋ ክልል።</p>
+      <p>በአንድ ትክክለኛ ዋጋ ሳይሆን እንደ Zone ምልክት አድርግ። Breakout ከተፈጠረ በኋላ Retest እና Candle Confirmation ጠብቅ።</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>04 • Risk Management</h2>
+    <div class="card">
+      <p>ከመግባትህ በፊት Stop Loss አስቀምጥ። በአንድ trade ላይ የምትቀበለውን ኪሳራ ቀድመህ ወስን።</p>
+      <p>Risk/Reward 1:2 ማለት 1 የአደጋ መጠን ለ2 የትርፍ ዕድል ማቀድ ነው፤ ትርፍ ዋስትና አይደለም።</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>05 • Wyckoff መሠረቶች</h2>
+    <div class="card">
+      <p><b class="gold">Accumulation:</b> ከውድቀት በኋላ ገበያው ሊሰበስብ የሚችልበት ክልል።</p>
+      <p><b class="gold">Markup:</b> የዋጋ መጨመር።</p>
+      <p><b class="gold">Distribution:</b> ከጭማሪ በኋላ የሽያጭ ስርጭት ሊኖር የሚችልበት ክልል።</p>
+      <p><b class="gold">Markdown:</b> የዋጋ መቀነስ።</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>06 • Trading Psychology</h2>
+    <div class="card">
+      <ul>
+        <li>የተወሰነውን የTrading Plan ተከተል።</li>
+        <li>ከLoss በኋላ በቁጣ አትግባ።</li>
+        <li>FOMO እና Revenge Trading አስወግድ።</li>
+        <li>የተሳሳተ ግብይትህን በJournal መዝግብ።</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>07 • XAUUSD M5 Scalping Strategy</h2>
+    <div class="card">
+      <span class="tag">EDUCATIONAL SETUP</span>
+      <div class="step"><b>1. H1 Direction</b><br>የአጠቃላይ አቅጣጫን ተመልከት። HH/HL ከሆነ bullish bias፤ LH/LL ከሆነ bearish bias።</div>
+      <div class="step"><b>2. M15 Zones</b><br>ጠንካራ Support እና Resistance ዞኖችን ምልክት አድርግ።</div>
+      <div class="step"><b>3. Breakout & Retest</b><br>ዋጋው ዞኑን ከሰበረ በኋላ ወደ ዞኑ መመለሱን ጠብቅ።</div>
+      <div class="step"><b>4. M5 Confirmation</b><br>Bullish/Bearish rejection ወይም engulfing candle እንዲዘጋ ጠብቅ።</div>
+      <div class="step"><b>5. SL & TP</b><br>SL ከsetup የሚያፈርሰው የswing ነጥብ በስተጀርባ አስቀምጥ። TP በቀጣዩ S/R ዞን ወይም በተወሰነ Risk/Reward መሠረት አቅድ።</div>
+      <p class="muted">High-impact news ሲኖር፣ spread ሲሰፋ ወይም ገበያው ሲያልተረጋጋ ከግብይት ተቆጠብ።</p>
+    </div>
+    <div class="card">
+      <h3>M5 Entry Checklist</h3>
+      <label class="checkrow"><input type="checkbox" class="check"> H1 አቅጣጫ ተለይቷል</label>
+      <label class="checkrow"><input type="checkbox" class="check"> M15 Support/Resistance Zone ተለይቷል</label>
+      <label class="checkrow"><input type="checkbox" class="check"> Breakout እና Retest ታይቷል</label>
+      <label class="checkrow"><input type="checkbox" class="check"> M5 Confirmation Candle ተዘግቷል</label>
+      <label class="checkrow"><input type="checkbox" class="check"> SL, TP እና Risk ተወስነዋል</label>
+      <div class="result" id="checkResult">0 / 5 ተሟልቷል</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>08 • M5 Practice</h2>
+    <div class="card">
+      <div class="scenario active" id="s0">
+        <span class="tag">Scenario 1</span><h3>Resistance Breakout + Retest</h3>
+        <p>ዋጋው Resistance ከሰበረ በኋላ Retest አድርጎ Bullish Rejection አሳየ። ምን ታደርጋለህ?</p>
+        <button class="buy" onclick="answer(0,'BUY')">BUY</button><button class="secondary" onclick="answer(0,'SELL')">SELL</button><button class="secondary" onclick="answer(0,'WAIT')">WAIT</button>
+        <div id="a0" class="result" hidden></div>
+      </div>
+      <div class="scenario" id="s1">
+        <span class="tag">Scenario 2</span><h3>Resistance Bearish Rejection</h3>
+        <p>ዋጋው Resistance ላይ ደርሶ Bearish Rejection አሳየ፣ ከዚያ M5 Bearish Confirmation ተዘጋ።</p>
+        <button class="secondary" onclick="answer(1,'BUY')">BUY</button><button class="sell" onclick="answer(1,'SELL')">SELL</button><button class="secondary" onclick="answer(1,'WAIT')">WAIT</button>
+        <div id="a1" class="result" hidden></div>
+      </div>
+      <div class="scenario" id="s2">
+        <span class="tag">Scenario 3</span><h3>High-impact News</h3>
+        <p>በቅርቡ ከፍተኛ ተፅዕኖ ያለው ዜና ይወጣል፤ spread ሰፍቷል እና ዋጋው ያልተረጋጋ ነው።</p>
+        <button class="secondary" onclick="answer(2,'BUY')">BUY</button><button class="secondary" onclick="answer(2,'SELL')">SELL</button><button class="buy" onclick="answer(2,'WAIT')">WAIT</button>
+        <div id="a2" class="result" hidden></div>
+      </div>
+      <hr><button class="secondary" onclick="nextScenario()">ቀጣይ Scenario →</button><span id="scenarioCount" class="muted">1 / 3</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>09 • Risk Calculator</h2>
+    <div class="card">
+      <label for="balance">Account Balance ($)</label><input id="balance" type="number" min="0" step="0.01" value="10">
+      <label for="risk">Risk (%)</label><input id="risk" type="number" min="0.1" max="100" step="0.1" value="1">
+      <button onclick="calcRisk()">Calculate Risk</button>
+      <div class="result" id="riskResult">የሚፈቀደው ኪሳራ መጠን እዚህ ይታያል።</div>
+      <p class="muted">ይህ ካልኩሌተር የRisk ዶላር መጠንን ብቻ ያሳያል፤ lot size ወይም ትርፍ አያረጋግጥም።</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>10 • Trading Journal</h2>
+    <div class="card">
+      <label for="journal">የዛሬ ግብይትህን ወይም የተማርከውን ጻፍ</label>
+      <textarea id="journal" rows="4" style="width:100%;padding:11px;border-radius:9px;background:#091625;color:white;border:1px solid #3a506a"></textarea>
+      <button onclick="saveJournal()">Save on this device</button>
+      <div id="journalStatus" class="muted"></div>
+    </div>
+  </section>
+  <footer>
+    XAU WOLF Trading Academy<br>
+    ትምህርታዊ መረጃ ብቻ ነው። የግብይት ምክር ወይም የትርፍ ዋስትና አይደለም። በDemo ተለማመድ እና ካፒታልህን ጠብቅ።
+  </footer>
+</main>
 <script>
-let current=1;const correct={1:'BUY',2:'SELL',3:'WAIT'};
-function answer(n,a){let msg=a===correct[n]?'ትክክል!':'እንደገና ያስቡ።';let why={1:'Breakout + retest + bullish rejection የBUY ማረጋገጫ ሊሆን ይችላል።',2:'Bearish rejection እና ከResistance በታች መዝጋት SELL ሊያመለክት ይችላል።',3:'በከፍተኛ ተፅዕኖ ዜና ጊዜ WAIT ጥንቃቄ ነው።'};document.getElementById('feedback').textContent=msg+' '+why[n];}
-function next(){document.getElementById('s'+current).classList.remove('active');current=current%3+1;document.getElementById('s'+current).classList.add('active');document.getElementById('feedback').textContent='መልስዎን ይምረጡ።';}
-function calc(){let b=Number(document.getElementById('bal').value),r=Number(document.getElementById('risk').value);if(b<=0||r<0||r>100){document.getElementById('riskout').textContent='ትክክለኛ Balance እና Risk ያስገቡ።';return;}document.getElementById('riskout').textContent='የሚፈቀደው ከፍተኛ ኪሳራ: $'+(b*r/100).toFixed(2);}
-function checkGates(){let a=[...document.querySelectorAll('.gate')],n=a.filter(x=>x.checked).length;document.getElementById('gateout').textContent=n===5?'5/5 ተሟልተዋል። ይህ ብቻውን የግብይት ምልክት አይደለም፤ ሁኔታውን እንደገና ያረጋግጡ።':n+'/5 ተሟልተዋል። ያልተሟሉትን ይመርምሩ፤ አትቸኩሉ።';}
-if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js');
-</script></body></html>
+let current=0;
+const correct=['BUY','SELL','WAIT'];
+const explanations=[
+'ትክክለኛው መልስ BUY ሊሆን ይችላል፤ ግን SL እና Risk ከተወሰኑ በኋላ ብቻ።',
+'ትክክለኛው መልስ SELL ሊሆን ይችላል፤ የM5 confirmation እና SL አስፈላጊ ናቸው።',
+'ትክክለኛው መልስ WAIT ነው። በዜና ጊዜ ያልተረጋጋ ገበያን መተው ይሻላል።'
+];
+function answer(i,v){const el=document.getElementById('a'+i);el.hidden=false;el.textContent=(v===correct[i]?'✓ ትክክል! ':'✗ ይህ አይደለም። ')+explanations[i];}
+function nextScenario(){document.getElementById('s'+current).classList.remove('active');current=(current+1)%3;document.getElementById('s'+current).classList.add('active');document.getElementById('scenarioCount').textContent=(current+1)+' / 3';}
+function calcRisk(){const b=Number(document.getElementById('balance').value),r=Number(document.getElementById('risk').value);const out=document.getElementById('riskResult');if(!(b>0)||!(r>0)||r>100){out.textContent='እባክህ ትክክለኛ Balance እና Risk አስገባ።';return;}out.textContent='የተመረጠው Risk: $'+(b*r/100).toFixed(2)+' ('+r+'%)';}
+document.querySelectorAll('.check').forEach(c=>c.addEventListener('change',()=>{const n=document.querySelectorAll('.check:checked').length;document.getElementById('checkResult').textContent=n+' / 5 ተሟልቷል';}));
+function saveJournal(){const v=document.getElementById('journal').value;try{localStorage.setItem('xauWolfJournal',v);document.getElementById('journalStatus').textContent='በዚህ መሣሪያ ላይ ተቀምጧል።';}catch(e){document.getElementById('journalStatus').textContent='ማስቀመጥ አልተቻለም።';}}
+try{document.getElementById('journal').value=localStorage.getItem('xauWolfJournal')||'';}catch(e){}
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+</script>
+</body>
+</html>
