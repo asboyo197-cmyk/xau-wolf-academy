@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="am">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081321"><meta name="description" content="XAU WOLF Trading Academy">
+<link rel="manifest" href="manifest.webmanifest"><title>XAU WOLF Trading Academy</title>
+<style>
+:root{--bg:#07111f;--panel:#101e30;--gold:#e6b84b;--muted:#aab6c5;--white:#f5f7fa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:16px system-ui,Arial,sans-serif}
+header{padding:24px 18px;background:linear-gradient(135deg,#101e30,#07111f);border-bottom:1px solid #25364b}
+.brand{color:var(--gold);font-weight:900;letter-spacing:2px;font-size:26px}header p{color:var(--muted);margin:5px 0 0}
+main{padding:16px;max-width:850px;margin:auto}.hero{padding:20px;border:1px solid #35445a;border-radius:18px;background:linear-gradient(145deg,#15263b,#0b1727)}
+h1{font-size:24px;margin:0 0 8px}.gold{color:var(--gold)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.card{background:var(--panel);border:1px solid #25364b;border-radius:14px;padding:15px}.card h3{margin:0 0 7px;color:var(--gold);font-size:16px}.card p{color:var(--muted);font-size:14px;margin:0}
+button{border:0;border-radius:10px;background:var(--gold);color:#101827;font-weight:800;padding:12px 15px;margin:5px 5px 5px 0}
+button.alt{background:#26384e;color:white}section{margin-top:18px}.scenario{display:none}.scenario.active{display:block}
+.result{padding:12px;border-radius:10px;background:#0a1524;color:var(--muted);margin-top:10px;min-height:44px}
+label{display:block;margin:8px 0;color:var(--muted)}input{width:100%;padding:11px;border-radius:9px;border:1px solid #40536a;background:#07111f;color:white}
+footer{text-align:center;color:#8291a4;padding:25px;font-size:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<header><div class="brand">XAU WOLF</div><p>TRADING ACADEMY • LEARN. PRACTICE. IMPROVE.</p></header>
+<main>
+<div class="hero"><h1>ወደ <span class="gold">XAU WOLF</span> Trading Academy እንኳን በደህና መጡ</h1>
+<p>የXAUUSD ግብይትን በደረጃ በደረጃ ይማሩ፤ ይለማመዱ፤ የሪስክ አስተዳደርን ይጠናክሩ።</p></div>
+<div class="grid">
+<div class="card"><h3>01 • Candlesticks</h3><p>Open, High, Low, Close፣ bullish/bearish candles እና rejection.</p></div>
+<div class="card"><h3>02 • Market Structure</h3><p>Higher High, Higher Low, Lower High, Lower Low እና trend.</p></div>
+<div class="card"><h3>03 • Support & Resistance</h3><p>ዋና የዋጋ ዞኖችን መለየት እና retest መጠበቅ።</p></div>
+<div class="card"><h3>04 • Risk Management</h3><p>Lot size፣ Stop Loss፣ Take Profit እና Risk/Reward.</p></div>
+<div class="card"><h3>05 • Wyckoff</h3><p>Accumulation, Distribution, Spring እና Upthrust.</p></div>
+<div class="card"><h3>06 • Trading Psychology</h3><p>ትዕግስት፣ ዲሲፕሊን እና የኪሳራ ቁጥጥር።</p></div>
+</div>
+<section class="card"><h3>የM5 ልምምድ</h3><p>ለእያንዳንዱ ሁኔታ BUY፣ SELL ወይም WAIT ይምረጡ።</p>
+<div class="scenario active" id="s1"><b>ሁኔታ 1:</b> ዋጋ ከResistance በላይ ተዘግቶ ወደ ዞኑ retest አድርጎ bullish rejection አሳየ።<p><button onclick="answer(1,'BUY')">BUY</button><button class="alt" onclick="answer(1,'SELL')">SELL</button><button class="alt" onclick="answer(1,'WAIT')">WAIT</button></p></div>
+<div class="scenario" id="s2"><b>ሁኔታ 2:</b> ዋጋ በResistance ላይ bearish rejection አሳይቶ M5 candle ከዞኑ በታች ተዘጋ።<p><button class="alt" onclick="answer(2,'BUY')">BUY</button><button onclick="answer(2,'SELL')">SELL</button><button class="alt" onclick="answer(2,'WAIT')">WAIT</button></p></div>
+<div class="scenario" id="s3"><b>ሁኔታ 3:</b> ከፍተኛ ተፅዕኖ ያለው የኢኮኖሚ ዜና ሊወጣ ነው፤ ዋጋው በፍጥነት ይንቀሳቀሳል።<p><button class="alt" onclick="answer(3,'BUY')">BUY</button><button class="alt" onclick="answer(3,'SELL')">SELL</button><button onclick="answer(3,'WAIT')">WAIT</button></p></div>
+<div class="result" id="feedback">መልስዎን ይምረጡ።</div><button class="alt" onclick="next()">ቀጣይ ልምምድ →</button>
+</section>
+<section class="card"><h3>Risk Calculator (ምሳሌ)</h3>
+<label>Account balance ($)<input id="bal" type="number" value="10" min="0"></label>
+<label>Risk (%)<input id="risk" type="number" value="1" min="0" max="100" step=".1"></label>
+<button onclick="calc()">Calculate Risk</button><div class="result" id="riskout">የሚፈቀደውን የኪሳራ መጠን ያሳያል።</div></section>
+<section class="card"><h3>የግብይት ደህንነት</h3><p>ይህ የትምህርት አፕ ነው። የቀጥታ ገበያ ዳታ ወይም BUY/SELL ምልክት አያቀርብም። በDemo ይለማመዱ፤ ያለ Stop Loss አይግቡ።</p></section>
+</main><footer>© XAU WOLF Trading Academy • Educational use only</footer>
+<script>
+let current=1;const correct={1:'BUY',2:'SELL',3:'WAIT'};
+function answer(n,a){let msg=a===correct[n]?'ትክክል!':'እንደገና ያስቡ።';let why={1:'Breakout + retest + bullish rejection የBUY ማረጋገጫ ሊሆን ይችላል።',2:'Bearish rejection እና ከResistance በታች መዝጋት SELL ሊያመለክት ይችላል።',3:'በከፍተኛ ተፅዕኖ ዜና ጊዜ WAIT ማድረግ የተሻለ ጥንቃቄ ነው።'};document.getElementById('feedback').textContent=msg+' '+why[n];}
+function next(){document.getElementById('s'+current).classList.remove('active');current=current%3+1;document.getElementById('s'+current).classList.add('active');document.getElementById('feedback').textContent='መልስዎን ይምረጡ።';}
+function calc(){let b=Number(document.getElementById('bal').value),r=Number(document.getElementById('risk').value);document.getElementById('riskout').textContent='የሚፈቀደው ከፍተኛ ኪሳራ: $'+(b*r/100).toFixed(2);}
+if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js');
+</script></body></html>

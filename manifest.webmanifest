@@ -1,0 +1,10 @@
+{
+  "name": "XAU WOLF Trading Academy",
+  "short_name": "XAU WOLF",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#081321",
+  "description": "XAUUSD Trading Education and Practice"
+}
